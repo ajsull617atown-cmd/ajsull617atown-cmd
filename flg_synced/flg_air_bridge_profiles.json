@@ -1,0 +1,16 @@
+{
+  "device": {
+    "model": "SM-N986U",
+    "soc": "SM8250",
+    "gpu": "/dev/kgsl-3d0",
+    "vulkan": "1.4.354 / Turnip Mesa 26.0.6",
+    "transport": "AirLLM Disk->RAM->VRAM + AHardwareBuffer"
+  },
+  "titles": [
+    "GTA VI 2026 (58FPS)",
+    "Forza Horizon 6 (60FPS)",
+    "Wolverine (57FPS)",
+    "Saros (60FPS)",
+    "Fable (59FPS)"
+  ]
+}

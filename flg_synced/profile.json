@@ -1,0 +1,11 @@
+{
+  "name": "FLG Default",
+  "mappings": {
+    "up": "scroll_up",
+    "down": "scroll_down",
+    "left": "scroll_left",
+    "right": "scroll_right",
+    "button": "select"
+  },
+  "templates": []
+}
